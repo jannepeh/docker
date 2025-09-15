@@ -170,6 +170,10 @@ Here are some screenshots demonstrating the app in action:
 
 ![Tech Room](screenshots/tech.png)
 
+#### Docker Desktop
+
+![Docker Desktop](screenshots/docker-desktop.png)
+
 ### Troubleshooting
 
 #### Port Already in Use
@@ -197,14 +201,6 @@ docker compose logs server
 # Force rebuild containers
 docker compose up --build
 ```
-
-#### Images
-
-![Docker Desktop](screenshots/docker-desktop.png)
-![General](screenshots/general.png)
-![News](screenshots/news.png)
-![Random](screenshots/random.png)
-![Tech](screenshots/tech.png)
 
 ### Contributing
 
